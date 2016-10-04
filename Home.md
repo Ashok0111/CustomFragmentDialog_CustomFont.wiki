@@ -1,0 +1,2 @@
+![](https://github.com/Ashok0111/CustomFragmentDialog_CustomFont/blob/Android_custom_fragment_dialogbox_custom_font/Screenshot_1475084905.png)Welcome to the CustomFragmentDialog_CustomFont wiki!
+![](https://github.com/Ashok0111/CustomFragmentDialog_CustomFont/blob/Android_custom_fragment_dialogbox_custom_font/Screenshot_1475084911.png)
